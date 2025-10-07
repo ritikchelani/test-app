@@ -1,0 +1,79 @@
+[
+  {
+    "id": "46e7a358-3f90-4e05-b339-8ad78cfdc91a",
+    "firstName": "Ritik ",
+    "lastName": "chelani",
+    "email": "",
+    "phone": "",
+    "lastInteraction": "2025-10-07",
+    "preferences": {
+      "wellnessGoals": "gain muscle"
+    },
+    "status": {}
+  },
+  {
+    "id": "1",
+    "firstName": "Jeo",
+    "lastName": "Yadav",
+    "email": "jeo@example.com",
+    "phone": "+91 90000 11111",
+    "lastInteraction": "2025-07-26",
+    "status": {
+      "interest": "Hot",
+      "followUp": "Need Follow Up",
+      "assignedTo": "Ratna Pathak"
+    }
+  },
+  {
+    "id": "3",
+    "firstName": "Jeo",
+    "lastName": "Yadav",
+    "email": "jeo3@example.com",
+    "phone": "+91 90000 33333",
+    "lastInteraction": "2025-07-26",
+    "status": {
+      "interest": "Warm",
+      "followUp": "Need Follow Up",
+      "assignedTo": "Ratna Pathak"
+    }
+  },
+  {
+    "id": "4",
+    "firstName": "Jeo",
+    "lastName": "Yadav",
+    "email": "jeo4@example.com",
+    "phone": "+91 90000 44444",
+    "lastInteraction": "2025-07-26",
+    "status": {
+      "interest": "Hot",
+      "followUp": "Need Follow Up",
+      "assignedTo": "Ratna Pathak"
+    }
+  },
+  {
+    "id": "5",
+    "firstName": "Jeo",
+    "lastName": "Yadav",
+    "email": "jeo5@example.com",
+    "phone": "+91 90000 55555",
+    "lastInteraction": "2025-07-26",
+    "status": {
+      "interest": "Cold",
+      "followUp": "Need Follow Up",
+      "assignedTo": "Ratna Pathak"
+    }
+  },
+  {
+    "id": "6",
+    "firstName": "Jeo",
+    "lastName": "Yadav",
+    "email": "jeo6@example.com",
+    "phone": "+91 90000 66666",
+    "lastInteraction": "2025-07-26",
+    "status": {
+      "interest": "Warm",
+      "followUp": "Need Follow Up",
+      "assignedTo": "Ratna Pathak"
+    }
+  }
+]
